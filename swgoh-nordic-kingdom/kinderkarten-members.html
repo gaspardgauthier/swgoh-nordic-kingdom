@@ -484,9 +484,9 @@
   function forgetKey() { const st = store(); if (st) { st.s.removeItem(STORE); st.l.removeItem(STORE); } }
   /* ───────── Parsing the Markdown into the War Room ───────── */
   const LANES = [
-    { id: 'ls', label: 'Light side', color: '#5cb8ff', re: /\b(LS\d?|Kafrene)\b/i },
-    { id: 'mx', label: 'Mixed', color: '#ffb547', re: /\b(MX\d?|Vandor)\b/i },
-    { id: 'ds', label: 'Dark side', color: '#ff4d5e', re: /\b(DS\d?|Malachor)\b/i },
+    { id: 'ls', label: 'Light side', color: '#5cb8ff', re: /\b(LS\d?|Kashyyyk|Lothal|Kafrene)\b/i },
+    { id: 'mx', label: 'Mixed', color: '#ffb547', re: /\b(MX\d?|Tatooine|Kessel|Vandor)\b/i },
+    { id: 'ds', label: 'Dark side', color: '#ff4d5e', re: /\b(DS\d?|Dathomir|Haven|Malachor)\b/i },
     { id: 'zeffo', label: 'Zeffo', color: '#b48cff', re: /Zeffo/i },
     { id: 'mando', label: 'Mandalore', color: '#6af0d0', re: /Mandalore/i },
   ];
